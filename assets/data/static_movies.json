@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Comedies",
+    "image": "assets/images/comedies.png"
+  },
+  {
+    "name": "Crime",
+    "image": "assets/images/crime.png"
+  },
+  {
+    "name": "Documentaries",
+    "image": "assets/images/documentaries.png"
+  },
+  {
+    "name": "Dramas",
+    "image": "assets/images/dramas.png"
+  },
+  {
+    "name": "Family",
+    "image": "assets/images/family.png"
+  },
+  {
+    "name": "Fantasy",
+    "image": "assets/images/fantasy.png"
+  },
+  {
+    "name": "Holidays",
+    "image": "assets/images/holidays.png"
+  },
+  {
+    "name": "Horror",
+    "image": "assets/images/horror.png"
+  },
+  {
+    "name": "Sci-Fi",
+    "image": "assets/images/scifi.png"
+  },
+  {
+    "name": "Thriller",
+    "image": "assets/images/thriller.png"
+  }
+]
